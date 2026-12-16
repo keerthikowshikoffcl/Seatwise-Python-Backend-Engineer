@@ -1,0 +1,15 @@
+fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_concurrent_single_winner (tests.test_app.BookingTests.test_concurrent_single_winner) ... ok
+test_exact_expiry (tests.test_app.BookingTests.test_exact_expiry) ... ok
+test_group_all_or_nothing (tests.test_app.BookingTests.test_group_all_or_nothing) ... ok
+test_release_api (tests.test_app.BookingTests.test_release_api) ... ok
+test_retry_and_ownership (tests.test_app.BookingTests.test_retry_and_ownership) ... ok
+test_fail_closed (tests.test_app.BoundaryTests.test_fail_closed) ... ok
+test_health_and_frontend (tests.test_app.BoundaryTests.test_health_and_frontend) ... ok
+test_production_auth (tests.test_app.BoundaryTests.test_production_auth) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.128s
+
+OK

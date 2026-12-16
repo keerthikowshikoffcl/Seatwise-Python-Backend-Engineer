@@ -1,0 +1,188 @@
+:root {
+  --bg: #0e1319;
+  --ink: #f5f7f8;
+  --panel: #171e27;
+  --soft: #a6b3c3;
+  --accent: #c0f488;
+  --tint: #263829;
+  --line: #2b3541;
+  --btn: #142115;
+}
+
+.grid {
+  grid-template-columns: 2.1fr 1fr;
+  align-items: start;
+}
+
+.stage {
+  text-align: center;
+  color: var(--soft);
+  font:
+    12px Consolas,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin: 24px 0 20px;
+}
+
+.stage svg {
+  display: block;
+  margin: auto;
+  width: 85%;
+  height: 35px;
+  filter: drop-shadow(0 5px 8px #c0f48855);
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 1fr repeat(6, 1.6fr) 1.05fr repeat(6, 1.6fr) 1fr;
+  gap: clamp(3px, 0.65vw, 10px);
+  margin: 9px 0;
+  align-items: center;
+  text-align: center;
+  color: var(--soft);
+  font-size: 12px;
+}
+
+.line button {
+  padding: 0;
+  font-size: clamp(10px, 1vw, 13px);
+  height: clamp(22px, 3vw, 38px);
+  background: #344251;
+  color: var(--ink);
+  border-radius: 8px 8px 4px 4px;
+  border: 1px solid #536272;
+  border-bottom: 3px solid #536272;
+  font-weight: 500;
+}
+
+.line .booked {
+  background: #202935;
+  border-color: #2b3541;
+  color: #667484;
+  opacity: 1;
+}
+
+.line .held {
+  background: #73552f;
+  border-color: #dcab5d;
+  color: #ffe1a8;
+  opacity: 1;
+}
+
+.line button.selected,
+.line button.selected:hover {
+  background: var(--accent);
+  color: var(--btn);
+  border-color: #90bb65;
+  opacity: 1;
+}
+
+.line:nth-child(even):not(:last-child) {
+  margin-bottom: 18px;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 13px;
+  color: var(--soft);
+  margin-top: 26px;
+}
+
+.legend span:before {
+  content: '';
+  display: inline-block;
+  background: #536272;
+  width: 11px;
+  height: 11px;
+  margin-right: 7px;
+  border-radius: 3px;
+}
+
+.legend span:nth-child(2):before {
+  background: var(--accent);
+}
+
+.legend span:nth-child(3):before {
+  background: #dcab5d;
+}
+
+.legend span:nth-child(4):before {
+  background: #2b3541;
+}
+
+.total {
+  border-top: 1px dashed #475365;
+  padding: 16px 0 4px;
+}
+
+.total b {
+  font-size: 26px;
+}
+
+#summary {
+  padding: 24px 0;
+  min-height: 90px;
+}
+
+#summary div + div {
+  margin-top: 12px;
+}
+
+#tip {
+  margin-top: 14px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.rates,
+#receipts div {
+  margin-top: 16px;
+}
+
+.rates div {
+  display: flex;
+  justify-content: space-between;
+  color: var(--soft);
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.rates strong {
+  color: var(--ink);
+}
+
+@media (max-width: 600px) {
+  .grid section {
+    padding: 14px;
+  }
+
+  .line {
+    gap: 3px;
+  }
+
+  .line button {
+    border-radius: 4px;
+    min-width: 0;
+  }
+
+  .legend {
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .stage {
+    margin: 10px 0;
+  }
+
+  .rates {
+    display: none;
+  }
+}
+
+.line button.free:disabled {
+  opacity: 1;
+}

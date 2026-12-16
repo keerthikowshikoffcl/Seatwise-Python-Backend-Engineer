@@ -1,0 +1,22 @@
+{
+  "hold": {
+    "id": "93be521d-1665-4da5-a1e4-f3697a1f5705",
+    "seats": [
+      "C5",
+      "C6"
+    ],
+    "status": "held",
+    "total_inr": 1300,
+    "expires_at": 1797442143
+  },
+  "confirmation": {
+    "id": "93be521d-1665-4da5-a1e4-f3697a1f5705",
+    "seats": [
+      "C5",
+      "C6"
+    ],
+    "status": "booked",
+    "total_inr": 1300,
+    "expires_at": null
+  }
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Seatwise · Evening in Blue</title>
+    <link rel="stylesheet" href="/static/base.css" />
+    <link rel="stylesheet" href="/static/app.css" />
+    <script defer src="/static/common.js"></script>
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="10" fill="#c0f488" />
+            <path d="M10 13h16l-4 4H10zm0 7h16l-4 4H10z" fill="#151e20" />
+          </svg>
+          Seatwise
+        </div>
+        <div class="row">
+          <span class="quiet hide-mobile">Hyderabad &nbsp; / &nbsp; Hall 01 &nbsp;</span>
+          <span class="status off" id="status">Connecting</span>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="hero between">
+        <div>
+          <div class="eyebrow">Live jazz &nbsp; / &nbsp; One performance</div>
+          <h1>Evening in Blue</h1>
+          <p>Riverlight Theatre, Hyderabad &nbsp; · &nbsp; 7:30 PM IST</p>
+        </div>
+        <span class="badge" id="count"></span>
+      </div>
+      <p id="error" role="alert"></p>
+      <div class="grid">
+        <section class="panel">
+          <div class="between">
+            <h2>Choose your seats</h2>
+            <small>Up to 4 per booking</small>
+          </div>
+          <div class="stage">
+            <svg viewBox="0 0 600 42" preserveAspectRatio="none">
+              <path d="M5 36 Q300 -28 595 36" stroke="#c0f488" stroke-width="2.5" fill="none" />
+            </svg>
+            Stage
+          </div>
+          <div id="map" aria-label="Seat map"></div>
+          <div class="legend">
+            <span>Available</span>
+            <span>Selected</span>
+            <span>Held</span>
+            <span>Booked</span>
+          </div>
+        </section>
+        <aside>
+          <section class="panel">
+            <div class="between">
+              <h2>Your booking</h2>
+              <span id="timer" class="badge" hidden></span>
+            </div>
+            <div id="summary"></div>
+            <div class="between total">
+              <strong>Total</strong>
+              <b id="price">₹0</b>
+            </div>
+            <button id="reserve" class="primary full" disabled>Hold seats</button>
+            <button id="release" class="full" hidden>Release hold</button>
+            <p id="tip">Seats are held for 2 minutes. No payment is taken.</p>
+          </section>
+          <section class="panel rates">
+            <h2>Ticket prices</h2>
+            <div>
+              Front · Rows A–B
+              <strong>₹900</strong>
+            </div>
+            <div>
+              Centre · Rows C–D
+              <strong>₹650</strong>
+            </div>
+            <div>
+              Rear · Rows E–F
+              <strong>₹450</strong>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <section id="receipts" aria-live="polite"></section>
+      <footer>
+        Demo performance &nbsp; / &nbsp; Prices in INR &nbsp; / &nbsp; A confirmed booking stays on this
+        server.
+      </footer>
+    </main>
+  </body>
+</html>
